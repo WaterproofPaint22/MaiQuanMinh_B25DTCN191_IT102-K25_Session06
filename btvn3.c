@@ -4,7 +4,7 @@ int main(){
     printf("Input a positive integer N: ");
     scanf("%d", &N);
     if (N <= 0){
-        printf ("Invalid number");
+        printf ("Invalid number.");
         return 1;
     }
     if (N > 0) {
